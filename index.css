@@ -1,0 +1,89 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+
+body{
+    display: flex;
+justify-content: center;
+align-items: center;
+height: 100dvh;
+background-color: #5665e9;
+
+}
+
+.main{
+    width: 650px;
+    background-color: #fff;
+    border-radius: 10px;
+    padding: 25px;
+
+}
+
+.gradient_box{
+    width: 100%;
+    height: 320px;
+    background: linear-gradient(to top, #5665e9,  #a271f8);
+    border-radius: 10px;
+}
+
+.row{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+    
+}
+
+.options{
+    font-size: 22px;
+    margin-bottom: 8px;
+}
+
+.selec_box{
+    border-radius: 6px;
+    padding: 10px 15px;
+    border: 1px solid #aaa;
+}
+select{
+    width: 100%;
+    border: none;
+    outline: none;
+    background-color: none;
+    font-size: 18px;
+}
+.colors input{
+height: 41px;
+width: 100px;
+
+}
+
+textarea{
+    width: 100%;
+    padding: 10px 15px;
+    color: #333;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    resize: none;
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.btns{
+    display: flex;
+    justify-content: center;
+button{
+    background-color: #5665e9;
+    color: #fff;
+    padding: 15px 20px;
+    width: 100%;
+    border-radius: 10px;
+    cursor: pointer;
+    max-width: 300px;
+    font-size: 20px;
+
+}
+
+}
